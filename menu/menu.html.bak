@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="menu.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+             scoop
+        </div>
+        <ul>
+            <li><a href="../home/home.html">Home</a></li>
+            <li><a href="../about/about.html">About</a></li>
+            <li><a href="#" class="active">Menu</a></li>
+             <li><a href="../contact/contact.html">contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="slider-section">
+        <div class="slider-placeholder">
+            
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <div class="title-container">
+            <h2>Our Delicious <span class="maroon-text">Menu</span></h2>
+            <p>Explore our wide variety of handmade sweets</p>
+        </div>
+
+        <div class="menu-grid">
+            
+            <div class="menu-item">
+                <img src="../photos/berry ice cream.jpg">
+                <div class="item-content">
+                    <h3>berry ice cream</h3>
+                    <p>A refreshing blend of sweet forest berries and creamy milk.</p>
+                    <span class="price">$12.00</span>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="../photos/cherry chocolate sundee.jpg" alt="Donut">
+                <div class="item-content">
+                    <h3>cherry chocolate sundee</h3>
+                    <p>Rich chocolate scoops topped with fresh cherries and syrup.</p>
+                    <span class="price">$4.50</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/choclate chip crunch.jpg">
+                <div class="item-content">
+                    <h3>choclate chip crunch</h3>
+                    <p>Classic vanilla loaded with crispy premium chocolate chips.</p>
+                    <span class="price">$5.00</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/download.jpg">
+                <div class="item-content">
+                    <h3>Vanilla Cherry Bowl</h3>
+                   <p>Smooth Madagascar vanilla served with a tart cherry glaze.</p>
+                    <span class="price">$8.00</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/ice cream tofi.jpg">
+                <div class="item-content">
+                    <h3>toffee flavor</h3>
+                    <p>Deep buttery caramel notes with a hint of roasted nuts.</p></p>
+                    <span class="price">$14.00</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/minty pistachio .jpg">
+                <div class="item-content">
+                    <h3>minty pistachio</h3>
+                    <p>Cool garden mint combined with crunchy Mediterranean pistachios.</p>
+                    <span class="price">$18.00</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/Peanut Butter Pretzele.jpg">
+                <div class="item-content">
+                    <h3>Peanut Butter Pretzele</h3>
+                    <p>The perfect mix of salty pretzels and creamy peanut butter.</p>
+                    <span class="price">$6.00</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/pistachio ice pops.jpg">
+                <div class="item-content">
+                    <h3>pistachio ice pops</h3>
+                    <p>Handcrafted frozen treats made with 100% natural pistachio.</p>
+                    <span class="price">$9.50</span>
+                </div>
+            </div>
+
+            <div class="menu-item2">
+                <img src="../photos/wild berry scoop.jpg">
+                <div class="item-content">
+                    <h3>wild berry</h3>
+                   <p>A vibrant burst of seasonal berries in every single scoop.</p>
+                    <span class="price">$10.00</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>Copyright &copy; 2026 All rights reserved | Made by <b>Hareth Al.Rawthy</b></p>
+    </footer>
+
+</body>
+</html>
